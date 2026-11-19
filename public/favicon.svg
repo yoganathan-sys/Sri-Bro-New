@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#245C36"/>
+  <!-- Banana Leaf Outline & Veins -->
+  <path d="M14 48C18 36 28 20 50 14C46 30 36 44 20 48C17 48 15 48 14 48Z" fill="#75A85B"/>
+  <path d="M14 48C26 36 38 24 50 14" stroke="#FAFAF5" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M26 37L34 41" stroke="#FAFAF5" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M33 30L41 33" stroke="#FAFAF5" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M39 23L46 25" stroke="#FAFAF5" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Fresh Banana Accent in Yellow -->
+  <path d="M22 52C28 52 38 48 46 38C43 40 35 43 27 43C22 43 20 47 22 52Z" fill="#E9C65B"/>
+</svg>
