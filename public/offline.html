@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline | Kavitha Industry</title>
+    <meta name="theme-color" content="#245C36" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      :root {
+        --bg: #FAFAF5;
+        --surface: #FFFFFF;
+        --primary: #245C36;
+        --secondary: #75A85B;
+        --accent: #E9C65B;
+        --text: #252B25;
+        --muted: #555E55;
+        --border: #E1E5DA;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121714;
+          --surface: #1B241E;
+          --primary: #75A85B;
+          --text: #F1F5F0;
+          --muted: #A8B2A8;
+          --border: #303B33;
+        }
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+      }
+      .card {
+        max-width: 440px;
+        width: 100%;
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 1.5rem;
+        padding: 2rem;
+        text-align: center;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+      }
+      .icon-wrap {
+        width: 64px;
+        height: 64px;
+        margin: 0 auto 1.25rem;
+        border-radius: 1rem;
+        background-color: #245C36;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .icon-wrap img {
+        width: 48px;
+        height: 48px;
+      }
+      h1 {
+        font-size: 1.375rem;
+        font-weight: 800;
+        margin-bottom: 0.5rem;
+      }
+      p {
+        font-size: 0.9rem;
+        color: var(--muted);
+        line-height: 1.55;
+        margin-bottom: 1.5rem;
+      }
+      .btn-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.8rem 1.25rem;
+        border-radius: 0.75rem;
+        font-size: 0.9rem;
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+        border: none;
+      }
+      .btn-primary {
+        background-color: #245C36;
+        color: #FFFFFF;
+      }
+      .btn-whatsapp {
+        background-color: #25D366;
+        color: #FFFFFF;
+      }
+      .btn-outline {
+        background-color: transparent;
+        color: var(--primary);
+        border: 1px solid var(--border);
+      }
+      .contact-note {
+        margin-top: 1.5rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.78rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="icon-wrap">
+        <img src="/icons/icon-192x192.png" alt="Kavitha Industry Logo" />
+      </div>
+      <h1>You are currently offline</h1>
+      <p>
+        Please check your internet connection to view the latest product updates from <strong>Kavitha Industry</strong>. You can still call our wholesale desk directly.
+      </p>
+      <div class="btn-group">
+        <button type="button" class="btn btn-primary" onclick="window.location.reload()">
+          Retry Connection
+        </button>
+        <a href="tel:+916369595170" class="btn btn-outline">
+          Call Primary: +91 6369595170
+        </a>
+        <a href="tel:+918072615880" class="btn btn-outline">
+          Call Secondary: +91 8072615880
+        </a>
+      </div>
+      <div class="contact-note">
+        Kavitha Industry &middot; Tirupathur, Tamil Nadu<br />
+        Email: kavithat470@gmail.com
+      </div>
+    </div>
+  </body>
+</html>

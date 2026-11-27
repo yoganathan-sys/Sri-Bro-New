@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, MessageCircle, Menu, X, Leaf, ChevronRight, Clock, MapPin, Sun, Moon } from 'lucide-react';
+import { Phone, MessageCircle, Menu, X, Leaf, ChevronRight, Clock, MapPin, Sun, Moon, Download } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/businessInfo';
 import { createWhatsAppUrl, createTelUrl, generateGeneralGreetingWhatsAppMessage } from '../utils/contactLinks';
 import { useTheme } from '../hooks/useTheme';
+import { usePWAInstall } from '../hooks/usePWAInstall';
+import { InstallAppModal } from './InstallAppModal';
 
 interface NavbarProps {
   onOpenQuickEnquiry?: () => void;
@@ -12,6 +14,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { isDark, toggleTheme } = useTheme();
+  const {
+    canPromptNative,
+    isInstalled,
+    platform,
+    showInstructionsModal,
+    setShowInstructionsModal,
+    triggerInstall,
+  } = usePWAInstall();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -152,6 +162,19 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
                 </button>
               )}
 
+              {/* Install App Button (Desktop: shown only when installable) */}
+              {!isInstalled && canPromptNative && (
+                <button
+                  type="button"
+                  onClick={triggerInstall}
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold text-brand-primary bg-brand-accent/25 hover:bg-brand-accent/40 border border-brand-accent/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary"
+                  title="Install Kavitha Industry App"
+                >
+                  <Download className="w-3.5 h-3.5" />
+                  <span>Install App</span>
+                </button>
+              )}
+
               {/* Compact Theme Switcher Button */}
               <button
                 type="button"
@@ -261,6 +284,20 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
 
             {/* Drawer Fast Actions */}
             <div className="mt-auto pt-4 border-t border-brand-border flex flex-col gap-3">
+              {!isInstalled && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileMenuOpen(false);
+                    triggerInstall();
+                  }}
+                  className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-brand-accent/25 hover:bg-brand-accent/40 text-brand-text border border-brand-accent/50 font-bold text-sm transition-colors"
+                >
+                  <Download className="w-4 h-4 text-brand-primary" />
+                  <span>Install App</span>
+                </button>
+              )}
+
               <a
                 href={generalWhatsAppUrl}
                 target="_blank"
@@ -288,6 +325,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
           </div>
         </div>
       )}
+
+      {/* PWA Install Instructions Modal for Unsupported / iOS Browsers */}
+      <InstallAppModal
+        isOpen={showInstructionsModal}
+        platform={platform}
+        onClose={() => setShowInstructionsModal(false)}
+      />
     </>
   );
 };
