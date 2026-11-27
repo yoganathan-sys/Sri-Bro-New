@@ -44,40 +44,54 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
 
   return (
     <>
-      {/* Top Notification Announcement Bar */}
-      <div className="bg-brand-primary text-white text-xs sm:text-sm py-2 px-4 border-b border-white/10 hidden md:block">
-        <div className="max-w-7xl mx-auto flex justify-between items-center">
-          <div className="flex items-center gap-4">
-            <span className="flex items-center gap-1.5 font-medium">
-              <span className="w-2 h-2 rounded-full bg-brand-accent animate-pulse" />
-              Daily Fresh Harvest Supply &middot; Chennai &amp; Bengaluru Daily Delivery
-            </span>
-            <span className="text-white/40">|</span>
-            <span className="flex items-center gap-1 text-white/90">
-              <Clock className="w-3.5 h-3.5 text-brand-accent" />
-              Early Morning 4:00 AM Hall Dispatch Available
-            </span>
-          </div>
+      {/* Top Notification Announcement Bar - Continuous Seamless Marquee */}
+      <div className="bg-brand-primary text-white text-xs sm:text-sm py-2 border-b border-white/10 overflow-hidden marquee-container">
+        <div className="animate-marquee whitespace-nowrap">
+          {[0, 1].map((trackIndex) => (
+            <div
+              key={trackIndex}
+              aria-hidden={trackIndex === 1 ? true : undefined}
+              className="flex items-center shrink-0 gap-6 pr-6"
+            >
+              <span className="flex items-center gap-1.5 font-medium">
+                <span className="w-2 h-2 rounded-full bg-brand-accent animate-pulse shrink-0" />
+                <span>Daily Fresh Harvest Supply &middot; Chennai &amp; Bengaluru Daily Delivery</span>
+              </span>
 
-          <div className="flex items-center gap-5">
-            <a
-              href={telUrl}
-              className="flex items-center gap-1.5 hover:text-brand-accent transition-colors font-medium"
-            >
-              <Phone className="w-3.5 h-3.5" />
-              <span>Direct Line: {BUSINESS_CONFIG.phone.display}</span>
-            </a>
-            <span className="text-white/40">|</span>
-            <a
-              href={BUSINESS_CONFIG.address.googleMapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1 hover:text-brand-accent transition-colors text-white/90"
-            >
-              <MapPin className="w-3.5 h-3.5" />
-              <span>Koyambedu, Chennai</span>
-            </a>
-          </div>
+              <span className="w-1.5 h-1.5 rounded-full bg-brand-accent shrink-0" />
+
+              <span className="flex items-center gap-1.5 text-white/90">
+                <Clock className="w-3.5 h-3.5 text-brand-accent shrink-0" />
+                <span>Early Morning 4:00 AM Hall Dispatch Available</span>
+              </span>
+
+              <span className="w-1.5 h-1.5 rounded-full bg-brand-accent shrink-0" />
+
+              <a
+                href={telUrl}
+                tabIndex={trackIndex === 1 ? -1 : undefined}
+                className="flex items-center gap-1.5 hover:text-brand-accent transition-colors font-medium"
+              >
+                <Phone className="w-3.5 h-3.5 text-brand-accent shrink-0" />
+                <span>Direct Line: {BUSINESS_CONFIG.phone.display}</span>
+              </a>
+
+              <span className="w-1.5 h-1.5 rounded-full bg-brand-accent shrink-0" />
+
+              <a
+                href={BUSINESS_CONFIG.address.googleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                tabIndex={trackIndex === 1 ? -1 : undefined}
+                className="flex items-center gap-1.5 hover:text-brand-accent transition-colors text-white/90"
+              >
+                <MapPin className="w-3.5 h-3.5 text-brand-accent shrink-0" />
+                <span>Location: {BUSINESS_CONFIG.address.city}, {BUSINESS_CONFIG.address.state}</span>
+              </a>
+
+              <span className="w-1.5 h-1.5 rounded-full bg-brand-accent shrink-0" />
+            </div>
+          ))}
         </div>
       </div>
 
