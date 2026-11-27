@@ -1,5 +1,5 @@
 import React from 'react';
-import { Leaf, Phone, MessageCircle, Mail, MapPin, ArrowUp } from 'lucide-react';
+import { Leaf, Phone, MessageCircle, Mail, MapPin, ArrowUp, ExternalLink } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/businessInfo';
 import { createWhatsAppUrl, createTelUrl, createSecondaryTelUrl, createMailtoUrl, generateGeneralGreetingWhatsAppMessage } from '../utils/contactLinks';
 
@@ -77,7 +77,19 @@ export const Footer: React.FC = () => {
             <div className="pt-2 flex flex-col gap-2.5 text-xs text-white/90">
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-brand-accent shrink-0 mt-0.5" />
-                <span>{BUSINESS_CONFIG.address.full}</span>
+                <div>
+                  <span className="font-semibold text-white block">Our Location &middot; Visit Us</span>
+                  <span className="text-white/80 block">{BUSINESS_CONFIG.address.full}</span>
+                  <a
+                    href={BUSINESS_CONFIG.address.googleMapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 mt-1 text-brand-accent hover:underline font-semibold"
+                  >
+                    <span>View Location on Google Maps</span>
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                </div>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-brand-accent shrink-0" />
@@ -159,14 +171,17 @@ export const Footer: React.FC = () => {
 
         </div>
 
-        {/* Bottom Bar: Copyright and Back to Top */}
-        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70">
+        {/* Bottom Bar: Copyright, Developer Credit, and Back to Top */}
+        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/70 text-center md:text-left">
           <div>
             &copy; {new Date().getFullYear()} {BUSINESS_CONFIG.companyName}. All rights reserved. Wholesale Fresh Banana &amp; Banana Leaves Supply.
           </div>
 
+          <div className="text-[11px] text-white/60 text-center">
+            Created by Yoganathan_A
+          </div>
+
           <div className="flex items-center gap-4">
-            <span className="text-white/60">Ready for Vercel Deployment</span>
             <button
               type="button"
               onClick={scrollToTop}

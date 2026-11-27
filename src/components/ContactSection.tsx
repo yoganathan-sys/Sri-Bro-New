@@ -122,7 +122,7 @@ export const ContactSection: React.FC = () => {
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="font-extrabold text-sm text-brand-text">Physical Yard Location</h4>
+                  <h4 className="font-extrabold text-sm text-brand-text">Our Location &middot; Visit Us</h4>
                   <p className="text-xs text-brand-text-muted mt-1 leading-relaxed">
                     {BUSINESS_CONFIG.address.full}
                   </p>
@@ -157,7 +157,7 @@ export const ContactSection: React.FC = () => {
                   className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-brand-bg hover:bg-brand-secondary/15 text-brand-primary border border-brand-border text-xs font-bold transition-colors"
                 >
                   <MapPin className="w-4 h-4 text-brand-secondary" />
-                  <span>Open Yard Location on Google Maps</span>
+                  <span>View Location on Google Maps</span>
                   <ExternalLink className="w-3.5 h-3.5 ml-1 text-brand-text-light" />
                 </a>
               </div>

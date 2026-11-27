@@ -88,7 +88,7 @@ export const BUSINESS_CONFIG: BusinessConfig = {
     pincode: "600092",
     full: "Wholesale Mandi Gate 4, G-Block Complex, Near Koyambedu Wholesale Market Complex, Chennai, Tamil Nadu - 600092",
     landmark: "Opposite Wholesale Banana Auction Yard",
-    googleMapsUrl: "https://maps.google.com/?q=Koyambedu+Wholesale+Market+Complex+Chennai",
+    googleMapsUrl: "https://maps.google.com/maps?q=12.5128617%2C78.6537637&z=17&hl=en",
   },
   operatingHours: {
     title: "Wholesale & Event Dispatch Hours",
