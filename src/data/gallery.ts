@@ -16,7 +16,7 @@ export const GALLERY_DATA: GalleryItem[] = [
     category: 'leaves',
     categoryLabel: 'Banana Leaves',
     description: 'Dew-fresh large dining leaves harvested early morning, inspected for tear-free edges and supple flexibility.',
-    imageUrl: 'https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1000&q=80',
+    imageUrl: '/images/sri-5.jpeg',
     altText: 'Vibrant green large banana leaves fresh from plantation',
     tag: 'Daily Harvest'
   },
@@ -36,7 +36,7 @@ export const GALLERY_DATA: GalleryItem[] = [
     category: 'packaging',
     categoryLabel: 'Sorting & Packaging',
     description: 'Leaves sorted by length and bound with natural banana fiber to keep leaves pliable and moist during transit.',
-    imageUrl: 'https://images.unsplash.com/photo-1607344645866-009c320c5ab8?auto=format&fit=crop&w=1000&q=80',
+    imageUrl: '/images/sri-1.jpeg',
     altText: 'Traditional banana leaf bundle tied with natural plant fiber',
     tag: 'Careful Packaging'
   },
@@ -76,7 +76,7 @@ export const GALLERY_DATA: GalleryItem[] = [
     category: 'leaves',
     categoryLabel: 'Banana Leaves',
     description: 'Full Dining Leaves (Muzhu Ilai) laid out for an authentic South Indian wedding banquet.',
-    imageUrl: 'https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?auto=format&fit=crop&w=1000&q=80',
+    imageUrl: '/images/sri-2.jpeg',
     altText: 'South Indian meal served traditionally on emerald green fresh banana leaf',
     tag: 'Banquet Dining'
   },
@@ -86,7 +86,7 @@ export const GALLERY_DATA: GalleryItem[] = [
     category: 'packaging',
     categoryLabel: 'Sorting & Packaging',
     description: 'Natural wax coating on fresh leaves enhances dining hygiene and keeps food aromatic and appetizing.',
-    imageUrl: 'https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=1000&q=80',
+    imageUrl: '/images/sri-3.jpeg',
     altText: 'Close up macro view of pristine green banana leaf veins',
     tag: '100% Natural'
   },

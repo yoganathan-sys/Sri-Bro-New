@@ -59,7 +59,7 @@ export const AboutSection: React.FC = () => {
           <div className="lg:col-span-6 relative">
             <div className="relative rounded-3xl overflow-hidden shadow-card border border-brand-border">
               <img
-                src="https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=800&q=80"
+                src="/images/sri-4.jpeg"
                 alt="Fresh Green Banana Leaf Plantation Sourcing"
                 className="w-full h-80 sm:h-96 object-cover"
               />

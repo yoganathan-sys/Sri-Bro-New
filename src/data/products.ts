@@ -175,7 +175,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
       'Fresh morning harvest packed in breathable banana stem wrap'
     ],
     idealFor: ['Marriage Halls (Kalyana Mandapams)', 'Seemantham & Housewarmings', 'Luxury Traditional Feasts', 'VIP Reception Tables'],
-    image: 'https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=800&q=80',
+    image: '/images/sri-5.jpeg',
     badge: 'Wedding Signature'
   },
   {
@@ -195,7 +195,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
       'Uniform size minimizes table overflow and mess'
     ],
     idealFor: ['Hotel Morning Tiffin Buffets', 'Corporate Canteens', 'Evening Tiffin Catering', 'Mess & Fast Food Outlets'],
-    image: 'https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=800&q=80',
+    image: '/images/sri-2.jpeg',
     badge: 'High Daily Volume'
   },
   {
@@ -215,7 +215,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
       'Compact packing easy to store in cold rooms'
     ],
     idealFor: ['Buffet Caterers', 'Restaurant Plate Liners', 'Party Halls', 'Food Stalls & Exhibitions'],
-    image: 'https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?auto=format&fit=crop&w=800&q=80',
+    image: '/images/sri-6.jpeg',
     badge: 'Ready-to-Serve'
   },
   {
@@ -235,7 +235,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
       'Emergency supplementary supplies on event day'
     ],
     idealFor: ['Wedding Caterers', 'Banana Leaf Retail Shops', 'Community Feasts (Annadhanam)', 'Convention Centers'],
-    image: 'https://images.unsplash.com/photo-1607344645866-009c320c5ab8?auto=format&fit=crop&w=800&q=80',
+    image: '/images/sri-4.jpeg',
     badge: 'Cost-Effective Bulk'
   },
   {
@@ -255,7 +255,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
       'Prompt clearance handling for airport cargo consignments'
     ],
     idealFor: ['International Exporters (Gulf, Europe, Singapore)', 'Interstate Long-Distance Buyers', 'Overseas Indian Restos'],
-    image: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80',
+    image: '/images/sri-1.jpeg',
     badge: 'Export Quality'
   },
   {
@@ -275,7 +275,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
       'Early 4:00 AM dispatch for auspicious morning rituals'
     ],
     idealFor: ['Temple Trusts & Archakars', 'Festival Celebrations', 'Pooja Stores', 'Housewarming Ceremonies'],
-    image: 'https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80',
+    image: '/images/sri-3.jpeg',
     badge: 'Rituals & Pooja'
   }
 ];

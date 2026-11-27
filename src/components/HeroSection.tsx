@@ -126,7 +126,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreProducts }) =
               {/* Main Visual Image */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white">
                 <img
-                  src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=900&q=80"
+                  src="/images/sri-5.jpeg"
                   alt="Fresh Banana Leaves (Vazha Ilai) and Farm Sourced Bananas"
                   className="w-full h-80 sm:h-96 object-cover hover:scale-105 transition-transform duration-700"
                 />
