@@ -15,12 +15,12 @@ export const MobileQuickContactBar: React.FC = () => {
   };
 
   return (
-    <div className="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-brand-border/80 px-3 py-2 shadow-2xl safe-area-pb">
+    <div className="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-brand-surface/95 backdrop-blur-md border-t border-brand-border/80 px-3 py-2 shadow-2xl safe-area-pb">
       <div className="grid grid-cols-3 gap-2">
         {/* Call Now */}
         <a
           href={telUrl}
-          className="flex flex-col items-center justify-center py-1.5 px-2 rounded-xl bg-brand-primary text-white text-[11px] font-bold shadow-sm active:scale-95 transition-transform"
+          className="flex flex-col items-center justify-center py-1.5 px-2 rounded-xl bg-brand-primary-solid text-white text-[11px] font-bold shadow-sm active:scale-95 transition-transform"
         >
           <Phone className="w-4 h-4 mb-0.5" />
           <span>Call Now</span>

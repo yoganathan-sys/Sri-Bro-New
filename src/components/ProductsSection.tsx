@@ -44,8 +44,8 @@ export const ProductsSection: React.FC = () => {
             onClick={() => setActiveTab('all')}
             className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm transition-all duration-200 ${
               activeTab === 'all'
-                ? 'bg-brand-primary text-white shadow-soft scale-105'
-                : 'bg-white text-brand-text hover:bg-brand-secondary/10 border border-brand-border'
+                ? 'bg-brand-primary-solid text-white shadow-soft scale-105'
+                : 'bg-brand-surface text-brand-text hover:bg-brand-secondary/10 border border-brand-border'
             }`}
           >
             <span>All Products ({PRODUCTS_DATA.length})</span>
@@ -56,8 +56,8 @@ export const ProductsSection: React.FC = () => {
             onClick={() => setActiveTab('bananas')}
             className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm transition-all duration-200 ${
               activeTab === 'bananas'
-                ? 'bg-brand-primary text-white shadow-soft scale-105'
-                : 'bg-white text-brand-text hover:bg-brand-secondary/10 border border-brand-border'
+                ? 'bg-brand-primary-solid text-white shadow-soft scale-105'
+                : 'bg-brand-surface text-brand-text hover:bg-brand-secondary/10 border border-brand-border'
             }`}
           >
             <Banana className="w-4 h-4 text-brand-accent" />
@@ -69,8 +69,8 @@ export const ProductsSection: React.FC = () => {
             onClick={() => setActiveTab('leaves')}
             className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm transition-all duration-200 ${
               activeTab === 'leaves'
-                ? 'bg-brand-primary text-white shadow-soft scale-105'
-                : 'bg-white text-brand-text hover:bg-brand-secondary/10 border border-brand-border'
+                ? 'bg-brand-primary-solid text-white shadow-soft scale-105'
+                : 'bg-brand-surface text-brand-text hover:bg-brand-secondary/10 border border-brand-border'
             }`}
           >
             <Leaf className="w-4 h-4 text-brand-secondary" />
@@ -81,7 +81,7 @@ export const ProductsSection: React.FC = () => {
         {/* Category A: Fresh Bananas Anchor Highlight */}
         {(activeTab === 'all' || activeTab === 'bananas') && (
           <div id="bananas" className="mb-16 scroll-mt-24">
-            <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-brand-primary to-brand-primary-dark text-white mb-8 shadow-card flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-brand-banner to-brand-banner-dark text-white mb-8 shadow-card flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
               <div className="max-w-2xl">
                 <span className="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-accent text-brand-text mb-3">
                   Category A &middot; Wholesale Supply
@@ -122,7 +122,7 @@ export const ProductsSection: React.FC = () => {
         {/* Category B: Fresh Banana Leaves Anchor Highlight */}
         {(activeTab === 'all' || activeTab === 'leaves') && (
           <div id="leaves" className="mb-12 scroll-mt-24">
-            <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#1c472a] to-brand-primary text-white mb-8 shadow-card flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border border-brand-secondary/30">
+            <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-brand-banner-dark to-brand-banner text-white mb-8 shadow-card flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border border-brand-secondary/30">
               <div className="max-w-2xl">
                 <span className="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-secondary text-white mb-3">
                   Category B &middot; Vazha Ilai Wholesale
@@ -161,7 +161,7 @@ export const ProductsSection: React.FC = () => {
         )}
 
         {/* Quick Custom Order Banner */}
-        <div className="mt-12 p-6 rounded-2xl bg-white border border-brand-border text-center shadow-soft">
+        <div className="mt-12 p-6 rounded-2xl bg-brand-surface border border-brand-border text-center shadow-soft">
           <h4 className="text-lg font-bold text-brand-text mb-2">
             Looking for a specific variety or large quantity contract?
           </h4>
@@ -171,7 +171,7 @@ export const ProductsSection: React.FC = () => {
           <div className="flex flex-wrap justify-center gap-3">
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-primary text-white font-bold text-xs sm:text-sm shadow-soft hover:bg-brand-primary-dark transition-all"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-primary-solid text-white font-bold text-xs sm:text-sm shadow-soft hover:bg-brand-primary-dark transition-all"
             >
               <span>Submit Custom Bulk Enquiry</span>
             </a>

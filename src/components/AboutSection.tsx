@@ -41,7 +41,7 @@ export const AboutSection: React.FC = () => {
   ];
 
   return (
-    <section id="about" className="py-16 md:py-24 bg-white border-y border-brand-border/60">
+    <section id="about" className="py-16 md:py-24 bg-brand-surface border-y border-brand-border/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -66,7 +66,7 @@ export const AboutSection: React.FC = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
               
               <div className="absolute bottom-6 left-6 right-6 text-white">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-primary text-xs font-bold uppercase tracking-wider mb-2 text-white">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-primary-solid text-xs font-bold uppercase tracking-wider mb-2 text-white">
                   <Sparkles className="w-3.5 h-3.5 text-brand-accent" />
                   Wholesale Supply Partner
                 </span>
@@ -82,7 +82,7 @@ export const AboutSection: React.FC = () => {
             {/* Overlapping Mini Card */}
             <div className="absolute -bottom-6 -right-4 sm:-bottom-8 sm:right-6 bg-brand-bg p-4 sm:p-5 rounded-2xl shadow-card border border-brand-border max-w-xs hidden sm:block">
               <div className="flex items-center gap-3">
-                <div className="w-11 h-11 rounded-xl bg-brand-primary text-white flex items-center justify-center font-black text-lg">
+                <div className="w-11 h-11 rounded-xl bg-brand-primary-solid text-white flex items-center justify-center font-black text-lg">
                   ✓
                 </div>
                 <div>
@@ -155,7 +155,7 @@ export const AboutSection: React.FC = () => {
                 key={idx}
                 className="p-6 rounded-2xl bg-brand-bg border border-brand-border hover:border-brand-secondary/40 shadow-soft hover:shadow-card transition-all duration-200 flex flex-col"
               >
-                <div className="w-12 h-12 rounded-xl bg-white shadow-soft text-brand-primary flex items-center justify-center mb-4">
+                <div className="w-12 h-12 rounded-xl bg-brand-surface shadow-soft text-brand-primary flex items-center justify-center mb-4">
                   <Icon className="w-6 h-6 text-brand-secondary" />
                 </div>
                 <h4 className="text-lg font-bold text-brand-text mb-2">{pillar.title}</h4>

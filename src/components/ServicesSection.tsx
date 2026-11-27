@@ -40,7 +40,7 @@ export const ServicesSection: React.FC = () => {
   };
 
   return (
-    <section id="services" className="py-16 md:py-24 bg-white border-y border-brand-border/60">
+    <section id="services" className="py-16 md:py-24 bg-brand-surface border-y border-brand-border/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -64,7 +64,7 @@ export const ServicesSection: React.FC = () => {
                 <div>
                   {/* Top Badge and Icon */}
                   <div className="flex items-center justify-between mb-5">
-                    <div className="w-12 h-12 rounded-2xl bg-white shadow-soft text-brand-primary flex items-center justify-center group-hover:bg-brand-primary group-hover:text-white transition-colors duration-300">
+                    <div className="w-12 h-12 rounded-2xl bg-brand-surface shadow-soft text-brand-primary flex items-center justify-center group-hover:bg-brand-primary-solid group-hover:text-white transition-colors duration-300">
                       <Icon className="w-6 h-6" />
                     </div>
                     <span className="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-brand-secondary/15 text-brand-primary border border-brand-secondary/20">
@@ -107,7 +107,7 @@ export const ServicesSection: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => handleServiceEnquiry(service)}
-                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-[#25D366] text-brand-primary hover:text-white border border-brand-border hover:border-[#25D366] text-xs font-bold shadow-soft transition-all"
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-surface hover:bg-[#25D366] text-brand-primary hover:text-white border border-brand-border hover:border-[#25D366] text-xs font-bold shadow-soft transition-all"
                   >
                     <MessageCircle className="w-3.5 h-3.5" />
                     <span>Enquire</span>
@@ -120,7 +120,7 @@ export const ServicesSection: React.FC = () => {
         </div>
 
         {/* Immediate Assistance Banner */}
-        <div className="mt-14 p-6 sm:p-8 rounded-3xl bg-brand-primary text-white shadow-card flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="mt-14 p-6 sm:p-8 rounded-3xl bg-brand-banner text-white shadow-card flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="max-w-xl text-center md:text-left">
             <span className="inline-block px-3 py-1 rounded-full text-xs font-extrabold uppercase bg-brand-accent text-brand-text mb-2">
               Wedding &amp; Event Emergency Supply
@@ -136,7 +136,7 @@ export const ServicesSection: React.FC = () => {
           <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
             <a
               href={createTelUrl()}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-brand-primary font-bold text-sm shadow-soft hover:bg-brand-bg transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-surface text-brand-primary font-bold text-sm shadow-soft hover:bg-brand-bg transition-colors"
             >
               <Phone className="w-4 h-4" />
               <span>Call Dispatch Desk</span>

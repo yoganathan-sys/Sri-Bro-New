@@ -33,13 +33,13 @@ export const DeliverySection: React.FC = () => {
           {DELIVERY_ZONES.map((zone) => (
             <div
               key={zone.id}
-              className="bg-white rounded-3xl p-7 sm:p-8 border border-brand-border shadow-soft hover:shadow-card transition-all duration-300 flex flex-col justify-between"
+              className="bg-brand-surface rounded-3xl p-7 sm:p-8 border border-brand-border shadow-soft hover:shadow-card transition-all duration-300 flex flex-col justify-between"
             >
               <div>
                 {/* City Header */}
                 <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
                   <div className="flex items-center gap-3">
-                    <div className="w-12 h-12 rounded-2xl bg-brand-primary text-brand-accent flex items-center justify-center shrink-0">
+                    <div className="w-12 h-12 rounded-2xl bg-brand-primary-solid text-brand-accent flex items-center justify-center shrink-0">
                       <MapPin className="w-6 h-6" />
                     </div>
                     <div>
@@ -127,7 +127,7 @@ export const DeliverySection: React.FC = () => {
         </div>
 
         {/* Future expansion note */}
-        <div className="p-6 rounded-2xl bg-white border border-brand-border/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <div className="p-6 rounded-2xl bg-brand-surface border border-brand-border/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-brand-secondary/20 text-brand-primary flex items-center justify-center shrink-0">
               <Truck className="w-5 h-5" />
@@ -144,7 +144,7 @@ export const DeliverySection: React.FC = () => {
 
           <a
             href="#contact"
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-primary text-white font-bold text-xs shadow-soft hover:bg-brand-primary-dark shrink-0"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-primary-solid text-white font-bold text-xs shadow-soft hover:bg-brand-primary-dark shrink-0"
           >
             <span>Ask for Custom Route</span>
             <ArrowRight className="w-3.5 h-3.5" />

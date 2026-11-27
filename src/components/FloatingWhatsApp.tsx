@@ -24,7 +24,7 @@ export const FloatingWhatsApp: React.FC = () => {
       
       {/* Popover Mini Chat Window */}
       {isOpen && (
-        <div className="mb-3 w-80 bg-white rounded-3xl shadow-2xl border border-brand-border overflow-hidden animate-fade-in text-brand-text">
+        <div className="mb-3 w-80 bg-brand-surface rounded-3xl shadow-2xl border border-brand-border overflow-hidden animate-fade-in text-brand-text">
           {/* Header */}
           <div className="bg-[#25D366] text-white p-4 flex items-center justify-between">
             <div className="flex items-center gap-2.5">
@@ -49,7 +49,7 @@ export const FloatingWhatsApp: React.FC = () => {
 
           {/* Chat Body */}
           <div className="p-4 bg-brand-bg space-y-3 text-xs">
-            <div className="bg-white p-3 rounded-2xl rounded-tl-sm shadow-sm border border-brand-border text-brand-text">
+            <div className="bg-brand-surface p-3 rounded-2xl rounded-tl-sm shadow-sm border border-brand-border text-brand-text">
               <p className="font-semibold text-brand-primary mb-1">
                 Vanakkam! 🙏 How can we assist your order today?
               </p>
@@ -66,7 +66,7 @@ export const FloatingWhatsApp: React.FC = () => {
                   openWhatsApp('Hello, I need pricing for 500 Wedding Banana Leaves (Muzhu Ilai) for Chennai.');
                   setIsOpen(false);
                 }}
-                className="text-left p-2 rounded-xl bg-white hover:bg-brand-secondary/15 border border-brand-border text-[11px] font-semibold text-brand-text transition-colors"
+                className="text-left p-2 rounded-xl bg-brand-surface hover:bg-brand-secondary/15 border border-brand-border text-[11px] font-semibold text-brand-text transition-colors"
               >
                 🌿 Wedding Banana Leaves Quote (500 pcs)
               </button>
@@ -77,7 +77,7 @@ export const FloatingWhatsApp: React.FC = () => {
                   openWhatsApp('Hello, what is today wholesale crate rate for Robusta and Poovan bananas?');
                   setIsOpen(false);
                 }}
-                className="text-left p-2 rounded-xl bg-white hover:bg-brand-secondary/15 border border-brand-border text-[11px] font-semibold text-brand-text transition-colors"
+                className="text-left p-2 rounded-xl bg-brand-surface hover:bg-brand-secondary/15 border border-brand-border text-[11px] font-semibold text-brand-text transition-colors"
               >
                 🍌 Today's Wholesale Banana Rates
               </button>
@@ -85,13 +85,13 @@ export const FloatingWhatsApp: React.FC = () => {
           </div>
 
           {/* Chat Input Form */}
-          <form onSubmit={handleSendQuickMessage} className="p-3 bg-white border-t border-brand-border flex items-center gap-2">
+          <form onSubmit={handleSendQuickMessage} className="p-3 bg-brand-surface border-t border-brand-border flex items-center gap-2">
             <input
               type="text"
               value={quickMsg}
               onChange={(e) => setQuickMsg(e.target.value)}
               placeholder="Type your requirements..."
-              className="flex-1 px-3 py-2 text-xs rounded-xl border border-brand-border focus:outline-none focus:border-[#25D366]"
+              className="flex-1 px-3 py-2 text-xs rounded-xl bg-brand-bg border border-brand-border text-brand-text focus:outline-none focus:border-[#25D366]"
             />
             <button
               type="submit"
@@ -111,7 +111,7 @@ export const FloatingWhatsApp: React.FC = () => {
           <button
             type="button"
             onClick={() => setIsOpen(true)}
-            className="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-white text-brand-text border border-brand-border shadow-card hover:bg-brand-bg transition-all text-xs font-bold"
+            className="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-brand-surface text-brand-text border border-brand-border shadow-card hover:bg-brand-bg transition-all text-xs font-bold"
           >
             <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
             <span>Chat on WhatsApp</span>

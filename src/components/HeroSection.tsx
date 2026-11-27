@@ -70,7 +70,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreProducts }) =
               <button
                 type="button"
                 onClick={onExploreProducts}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white bg-brand-primary hover:bg-brand-primary-dark shadow-soft hover:shadow-card transition-all duration-200 hover:-translate-y-0.5 text-base"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white bg-brand-primary-solid hover:bg-brand-primary-dark shadow-soft hover:shadow-card transition-all duration-200 hover:-translate-y-0.5 text-base"
               >
                 <span>Explore Products</span>
                 <ArrowDown className="w-4 h-4" />
@@ -90,7 +90,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreProducts }) =
               {/* Call Now CTA */}
               <a
                 href={telUrl}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-brand-primary bg-white hover:bg-brand-secondary/10 border border-brand-border shadow-soft transition-all duration-200 text-base"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-brand-primary bg-brand-surface hover:bg-brand-secondary/10 border border-brand-border shadow-soft transition-all duration-200 text-base"
               >
                 <Phone className="w-4 h-4 text-brand-primary" />
                 <span>Call Now</span>
@@ -124,7 +124,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreProducts }) =
             <div className="relative mx-auto max-w-md lg:max-w-none">
               
               {/* Main Visual Image */}
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-brand-surface bg-brand-surface">
                 <img
                   src="/images/sri-5.jpeg"
                   alt="Fresh Banana Leaves (Vazha Ilai) and Farm Sourced Bananas"
@@ -135,10 +135,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreProducts }) =
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
 
                 {/* Bottom Card Overlay */}
-                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-white/95 backdrop-blur-md shadow-card border border-white/60">
+                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-brand-surface/95 backdrop-blur-md shadow-card border border-brand-border/60">
                   <div className="flex items-center justify-between">
                     <div>
-                      <span className="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold uppercase bg-brand-primary text-white mb-1">
+                      <span className="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold uppercase bg-brand-primary-solid text-white mb-1">
                         Daily Fresh Supply
                       </span>
                       <h4 className="font-extrabold text-sm text-brand-text">
@@ -156,7 +156,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreProducts }) =
               </div>
 
               {/* Floating Small Card: Bananas */}
-              <div className="absolute -top-6 -left-6 sm:-left-8 bg-white p-3.5 rounded-2xl shadow-card border border-brand-border/60 max-w-[200px] hidden sm:block animate-bounce-subtle">
+              <div className="absolute -top-6 -left-6 sm:-left-8 bg-brand-surface p-3.5 rounded-2xl shadow-card border border-brand-border/60 max-w-[200px] hidden sm:block animate-bounce-subtle">
                 <div className="flex items-center gap-3">
                   <img
                     src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?auto=format&fit=crop&w=150&q=80"
@@ -171,7 +171,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreProducts }) =
               </div>
 
               {/* Floating Small Card: Location delivery badge */}
-              <div className="absolute -bottom-6 -right-4 sm:-right-6 bg-brand-primary text-white p-4 rounded-2xl shadow-card border border-brand-primary-light max-w-[220px]">
+              <div className="absolute -bottom-6 -right-4 sm:-right-6 bg-brand-banner text-white p-4 rounded-2xl shadow-card border border-brand-primary-light/40 max-w-[220px]">
                 <div className="flex items-start gap-2.5">
                   <Truck className="w-5 h-5 text-brand-accent shrink-0 mt-0.5" />
                   <div>
@@ -193,7 +193,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreProducts }) =
             return (
               <div
                 key={idx}
-                className="bg-white p-5 rounded-2xl border border-brand-border/70 shadow-soft hover:shadow-card transition-all duration-200 flex items-start gap-3.5"
+                className="bg-brand-surface p-5 rounded-2xl border border-brand-border/70 shadow-soft hover:shadow-card transition-all duration-200 flex items-start gap-3.5"
               >
                 <div className="w-10 h-10 rounded-xl bg-brand-secondary/15 text-brand-primary flex items-center justify-center shrink-0">
                   <Icon className="w-5 h-5" />

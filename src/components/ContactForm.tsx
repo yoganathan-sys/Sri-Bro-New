@@ -130,9 +130,9 @@ export const ContactForm: React.FC = () => {
   };
 
   return (
-    <div className="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-brand-border shadow-card">
+    <div className="bg-brand-surface rounded-3xl p-6 sm:p-8 lg:p-10 border border-brand-border shadow-card">
       <div className="mb-6">
-        <span className="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase bg-brand-primary text-white mb-2">
+        <span className="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase bg-brand-primary-solid text-white mb-2">
           Direct Wholesale Quote Request
         </span>
         <h3 className="text-2xl font-black text-brand-text">
@@ -169,7 +169,7 @@ export const ContactForm: React.FC = () => {
                 if (errors.name) setErrors({ ...errors, name: '' });
               }}
               placeholder="e.g. S. Ramanathan / Krishna Catering"
-              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-white focus:outline-none transition-colors ${
+              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-brand-surface focus:outline-none transition-colors ${
                 errors.name ? 'border-red-500 ring-1 ring-red-500' : 'border-brand-border focus:border-brand-primary'
               }`}
             />
@@ -193,7 +193,7 @@ export const ContactForm: React.FC = () => {
                 if (errors.mobile) setErrors({ ...errors, mobile: '' });
               }}
               placeholder="e.g. 6369595170"
-              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-white focus:outline-none transition-colors ${
+              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-brand-surface focus:outline-none transition-colors ${
                 errors.mobile ? 'border-red-500 ring-1 ring-red-500' : 'border-brand-border focus:border-brand-primary'
               }`}
             />
@@ -220,7 +220,7 @@ export const ContactForm: React.FC = () => {
                 if (errors.email) setErrors({ ...errors, email: '' });
               }}
               placeholder="e.g. wholesale@yourcatering.com"
-              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-white focus:outline-none transition-colors ${
+              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-brand-surface focus:outline-none transition-colors ${
                 errors.email ? 'border-red-500 ring-1 ring-red-500' : 'border-brand-border focus:border-brand-primary'
               }`}
             />
@@ -239,7 +239,7 @@ export const ContactForm: React.FC = () => {
             <select
               value={formData.category}
               onChange={(e) => setFormData({ ...formData, category: e.target.value })}
-              className="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:border-brand-primary text-sm font-medium"
+              className="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:border-brand-primary text-sm font-medium"
             >
               {productCategories.map((cat) => (
                 <option key={cat} value={cat}>{cat}</option>
@@ -257,7 +257,7 @@ export const ContactForm: React.FC = () => {
             <select
               value={formData.orderType}
               onChange={(e) => setFormData({ ...formData, orderType: e.target.value })}
-              className="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:border-brand-primary text-sm font-medium"
+              className="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:border-brand-primary text-sm font-medium"
             >
               {orderTypes.map((ot) => (
                 <option key={ot} value={ot}>{ot}</option>
@@ -277,7 +277,7 @@ export const ContactForm: React.FC = () => {
                 if (errors.quantity) setErrors({ ...errors, quantity: '' });
               }}
               placeholder="e.g. 500 Dining Leaves / 25 Bunches Poovan"
-              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-white focus:outline-none transition-colors ${
+              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-brand-surface focus:outline-none transition-colors ${
                 errors.quantity ? 'border-red-500 ring-1 ring-red-500' : 'border-brand-border focus:border-brand-primary'
               }`}
             />
@@ -299,7 +299,7 @@ export const ContactForm: React.FC = () => {
             <select
               value={formData.deliveryLocation}
               onChange={(e) => setFormData({ ...formData, deliveryLocation: e.target.value })}
-              className="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:border-brand-primary text-sm font-medium"
+              className="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:border-brand-primary text-sm font-medium"
             >
               {deliveryLocations.map((loc) => (
                 <option key={loc} value={loc}>{loc}</option>
@@ -319,7 +319,7 @@ export const ContactForm: React.FC = () => {
                 if (errors.requiredDate) setErrors({ ...errors, requiredDate: '' });
               }}
               placeholder="e.g. 25 December, 4:00 AM Morning"
-              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-white focus:outline-none transition-colors ${
+              className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-brand-surface focus:outline-none transition-colors ${
                 errors.requiredDate ? 'border-red-500 ring-1 ring-red-500' : 'border-brand-border focus:border-brand-primary'
               }`}
             />
@@ -342,7 +342,7 @@ export const ContactForm: React.FC = () => {
             value={formData.additionalMessage}
             onChange={(e) => setFormData({ ...formData, additionalMessage: e.target.value })}
             placeholder="e.g. Hall name, stage timing, requirement for extra broad banana leaves for VIP table, or export packing preference"
-            className="w-full px-4 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:border-brand-primary text-sm font-medium"
+            className="w-full px-4 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:border-brand-primary text-sm font-medium"
           />
         </div>
 
@@ -370,7 +370,7 @@ export const ContactForm: React.FC = () => {
           <button
             type="button"
             onClick={handleSendViaEmail}
-            className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl font-bold text-brand-primary bg-white hover:bg-brand-secondary/15 border border-brand-border shadow-soft transition-all duration-200 text-sm hover:-translate-y-0.5"
+            className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl font-bold text-brand-primary bg-brand-surface hover:bg-brand-secondary/15 border border-brand-border shadow-soft transition-all duration-200 text-sm hover:-translate-y-0.5"
           >
             <Mail className="w-4 h-4 text-brand-primary" />
             <span>Send Enquiry via Email</span>

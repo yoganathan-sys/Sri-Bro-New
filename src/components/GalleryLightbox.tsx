@@ -28,11 +28,11 @@ export const GalleryLightbox: React.FC<GalleryLightboxProps> = ({ item, onClose,
       onClick={onClose}
     >
       <div 
-        className="relative max-w-4xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]"
+        className="relative max-w-4xl w-full bg-brand-surface rounded-3xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top Control Bar */}
-        <div className="flex items-center justify-between p-4 bg-brand-primary text-white">
+        <div className="flex items-center justify-between p-4 bg-brand-banner text-white">
           <div className="flex items-center gap-2">
             <span className="px-2.5 py-0.5 rounded text-[11px] font-extrabold uppercase bg-brand-accent text-brand-text">
               {item.categoryLabel}
@@ -78,7 +78,7 @@ export const GalleryLightbox: React.FC<GalleryLightboxProps> = ({ item, onClose,
         </div>
 
         {/* Bottom Description & Fast Action */}
-        <div className="p-5 sm:p-6 bg-white border-t border-brand-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div className="p-5 sm:p-6 bg-brand-surface border-t border-brand-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
             <h3 className="text-lg sm:text-xl font-bold text-brand-text leading-tight">{item.title}</h3>
             <p className="text-xs sm:text-sm text-brand-text-muted mt-1 max-w-xl">{item.description}</p>

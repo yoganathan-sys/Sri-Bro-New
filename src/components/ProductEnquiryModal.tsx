@@ -48,11 +48,11 @@ export const ProductEnquiryModal: React.FC<ProductEnquiryModalProps> = ({ produc
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fade-in overflow-y-auto">
       <div 
-        className="relative w-full max-w-xl bg-white rounded-3xl shadow-2xl border border-brand-border overflow-hidden my-8"
+        className="relative w-full max-w-xl bg-brand-surface rounded-3xl shadow-2xl border border-brand-border overflow-hidden my-8"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Header */}
-        <div className="bg-brand-primary p-5 sm:p-6 text-white flex items-start justify-between">
+        <div className="bg-brand-banner p-5 sm:p-6 text-white flex items-start justify-between">
           <div className="flex items-center gap-3.5">
             <img
               src={product.image}
@@ -100,7 +100,7 @@ export const ProductEnquiryModal: React.FC<ProductEnquiryModalProps> = ({ produc
               value={customerName}
               onChange={(e) => setCustomerName(e.target.value)}
               placeholder="e.g. Anand Caterers / Sri Hall Manager"
-              className="w-full px-3.5 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
             />
           </div>
 
@@ -113,7 +113,7 @@ export const ProductEnquiryModal: React.FC<ProductEnquiryModalProps> = ({ produc
               <select
                 value={orderType}
                 onChange={(e) => setOrderType(e.target.value)}
-                className="w-full px-3 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
+                className="w-full px-3 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
               >
                 {orderTypes.map((ot) => (
                   <option key={ot} value={ot}>{ot}</option>
@@ -131,7 +131,7 @@ export const ProductEnquiryModal: React.FC<ProductEnquiryModalProps> = ({ produc
                 value={quantity}
                 onChange={(e) => setQuantity(e.target.value)}
                 placeholder="e.g. 500 Leaves / 20 Bunches / 1 Ton"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
                 required
               />
             </div>
@@ -146,7 +146,7 @@ export const ProductEnquiryModal: React.FC<ProductEnquiryModalProps> = ({ produc
               <select
                 value={deliveryLocation}
                 onChange={(e) => setDeliveryLocation(e.target.value)}
-                className="w-full px-3 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
+                className="w-full px-3 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
               >
                 <option value="Chennai (All Wedding Halls & Markets)">Chennai, Tamil Nadu</option>
                 <option value="Bengaluru (All Halls & Markets)">Bengaluru, Karnataka</option>
@@ -165,7 +165,7 @@ export const ProductEnquiryModal: React.FC<ProductEnquiryModalProps> = ({ produc
                 value={requiredDate}
                 onChange={(e) => setRequiredDate(e.target.value)}
                 placeholder="e.g. 25 Dec Morning 4:00 AM"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
               />
             </div>
           </div>
@@ -180,7 +180,7 @@ export const ProductEnquiryModal: React.FC<ProductEnquiryModalProps> = ({ produc
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="e.g. Please send Muzhu Ilai with thick rib, require hall gate delivery"
-              className="w-full px-3.5 py-2 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
+              className="w-full px-3.5 py-2 rounded-xl border border-brand-border bg-brand-bg/50 focus:bg-brand-surface focus:outline-none focus:ring-2 focus:ring-brand-primary/20 focus:border-brand-primary text-sm font-medium"
             />
           </div>
 

@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, MessageCircle, Menu, X, Leaf, ChevronRight, Clock, MapPin } from 'lucide-react';
+import { Phone, MessageCircle, Menu, X, Leaf, ChevronRight, Clock, MapPin, Sun, Moon } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/businessInfo';
 import { createWhatsAppUrl, createTelUrl, generateGeneralGreetingWhatsAppMessage } from '../utils/contactLinks';
+import { useTheme } from '../hooks/useTheme';
 
 interface NavbarProps {
   onOpenQuickEnquiry?: () => void;
@@ -10,6 +11,7 @@ interface NavbarProps {
 export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { isDark, toggleTheme } = useTheme();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -45,7 +47,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
   return (
     <>
       {/* Top Notification Announcement Bar - Continuous Seamless Marquee */}
-      <div className="bg-brand-primary text-white text-xs sm:text-sm py-2 border-b border-white/10 overflow-hidden marquee-container">
+      <div className="bg-brand-banner text-white text-xs sm:text-sm py-2 border-b border-white/10 overflow-hidden marquee-container">
         <div className="animate-marquee whitespace-nowrap">
           {[0, 1].map((trackIndex) => (
             <div
@@ -99,8 +101,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
       <header
         className={`sticky top-0 z-40 transition-all duration-300 ${
           isScrolled
-            ? 'bg-white/95 backdrop-blur-md shadow-card py-3 border-b border-brand-border/60'
-            : 'bg-white/90 backdrop-blur-sm py-4 border-b border-brand-border/40'
+            ? 'bg-brand-surface/95 backdrop-blur-md shadow-card py-3 border-b border-brand-border/60'
+            : 'bg-brand-surface/90 backdrop-blur-sm py-4 border-b border-brand-border/40'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -111,7 +113,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
               onClick={(e) => handleNavClick(e, '#home')}
               className="flex items-center gap-3 group focus:outline-none"
             >
-              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-brand-primary to-brand-primary-dark flex items-center justify-center text-white shadow-soft group-hover:scale-105 transition-transform duration-200">
+              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-brand-primary-solid to-brand-banner-dark flex items-center justify-center text-white shadow-soft group-hover:scale-105 transition-transform duration-200">
                 <Leaf className="w-6 h-6 text-brand-accent transform group-hover:rotate-12 transition-transform duration-300" />
               </div>
               <div className="flex flex-col">
@@ -138,8 +140,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
               ))}
             </nav>
 
-            {/* Desktop Direct Contact Action Buttons */}
-            <div className="hidden sm:flex items-center gap-3">
+            {/* Desktop Direct Contact Action Buttons + Theme Toggle */}
+            <div className="hidden sm:flex items-center gap-2.5">
               {onOpenQuickEnquiry && (
                 <button
                   type="button"
@@ -149,6 +151,21 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
                   <span>Quick Catalogue</span>
                 </button>
               )}
+
+              {/* Compact Theme Switcher Button */}
+              <button
+                type="button"
+                onClick={toggleTheme}
+                aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+                title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+                className="p-2 rounded-xl text-brand-text hover:text-brand-primary bg-brand-bg hover:bg-brand-secondary/15 border border-brand-border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary"
+              >
+                {isDark ? (
+                  <Sun className="w-4 h-4 text-brand-accent transition-transform duration-200" />
+                ) : (
+                  <Moon className="w-4 h-4 text-brand-primary transition-transform duration-200" />
+                )}
+              </button>
 
               {/* Phone Call Link */}
               <a
@@ -173,15 +190,31 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
               </a>
             </div>
 
-            {/* Mobile Menu Hamburger Button */}
-            <button
-              type="button"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2 rounded-xl text-brand-text hover:text-brand-primary hover:bg-brand-bg border border-brand-border/60 transition-colors"
-              aria-label="Toggle mobile menu"
-            >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+            {/* Mobile Controls: Theme Toggle + Hamburger Button */}
+            <div className="lg:hidden flex items-center gap-2">
+              <button
+                type="button"
+                onClick={toggleTheme}
+                aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+                title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+                className="sm:hidden p-2 rounded-xl text-brand-text hover:text-brand-primary bg-brand-bg hover:bg-brand-secondary/15 border border-brand-border/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary"
+              >
+                {isDark ? (
+                  <Sun className="w-5 h-5 text-brand-accent" />
+                ) : (
+                  <Moon className="w-5 h-5 text-brand-primary" />
+                )}
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                className="p-2 rounded-xl text-brand-text hover:text-brand-primary hover:bg-brand-bg border border-brand-border/60 transition-colors"
+                aria-label="Toggle mobile menu"
+              >
+                {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              </button>
+            </div>
           </div>
         </div>
       </header>
@@ -189,11 +222,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
         <div className="lg:hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-sm animate-fade-in">
-          <div className="fixed inset-y-0 right-0 max-w-xs w-full bg-white shadow-2xl flex flex-col p-6 overflow-y-auto">
+          <div className="fixed inset-y-0 right-0 max-w-xs w-full bg-brand-surface shadow-2xl flex flex-col p-6 overflow-y-auto">
             {/* Drawer Header */}
             <div className="flex items-center justify-between pb-4 border-b border-brand-border">
               <div className="flex items-center gap-2.5">
-                <div className="w-9 h-9 rounded-lg bg-brand-primary flex items-center justify-center text-brand-accent">
+                <div className="w-9 h-9 rounded-lg bg-brand-primary-solid flex items-center justify-center text-brand-accent">
                   <Leaf className="w-5 h-5" />
                 </div>
                 <div>
@@ -242,7 +275,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuickEnquiry }) => {
               <a
                 href={telUrl}
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-brand-primary text-white font-bold text-sm shadow-soft"
+                className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-brand-primary-solid text-white font-bold text-sm shadow-soft"
               >
                 <Phone className="w-4 h-4" />
                 <span>Call {BUSINESS_CONFIG.phone.display}</span>

@@ -20,7 +20,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onCustomizeEn
   };
 
   return (
-    <div className="bg-white rounded-3xl overflow-hidden border border-brand-border/80 shadow-soft hover:shadow-card transition-all duration-300 flex flex-col group hover:-translate-y-1">
+    <div className="bg-brand-surface rounded-3xl overflow-hidden border border-brand-border/80 shadow-soft hover:shadow-card transition-all duration-300 flex flex-col group hover:-translate-y-1">
       {/* Product Image Header */}
       <div className="relative h-56 sm:h-64 overflow-hidden bg-brand-bg">
         <img
@@ -34,13 +34,13 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onCustomizeEn
         {/* Top Badges */}
         <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
           {product.badge && (
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-brand-primary/90 text-brand-accent backdrop-blur-md shadow-sm border border-brand-accent/30">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-brand-primary-solid/90 text-brand-accent backdrop-blur-md shadow-sm border border-brand-accent/30">
               <Sparkles className="w-3 h-3 fill-brand-accent" />
               <span>{product.badge}</span>
             </span>
           )}
 
-          <span className="ml-auto inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white/90 text-brand-text backdrop-blur-md shadow-sm">
+          <span className="ml-auto inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-brand-surface/90 text-brand-text backdrop-blur-md shadow-sm">
             <Package className="w-3 h-3 text-brand-secondary" />
             <span>Min: {product.minOrder}</span>
           </span>

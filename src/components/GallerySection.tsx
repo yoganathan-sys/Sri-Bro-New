@@ -35,7 +35,7 @@ export const GallerySection: React.FC = () => {
   const currentLightboxItem = activeLightboxIndex !== null ? filteredItems[activeLightboxIndex] : null;
 
   return (
-    <section id="gallery" className="py-16 md:py-24 bg-white border-y border-brand-border/60">
+    <section id="gallery" className="py-16 md:py-24 bg-brand-surface border-y border-brand-border/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -58,7 +58,7 @@ export const GallerySection: React.FC = () => {
               }}
               className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 ${
                 selectedCategory === cat.id
-                  ? 'bg-brand-primary text-white shadow-soft scale-105'
+                  ? 'bg-brand-primary-solid text-white shadow-soft scale-105'
                   : 'bg-brand-bg text-brand-text hover:bg-brand-secondary/15 border border-brand-border'
               }`}
             >
@@ -87,7 +87,7 @@ export const GallerySection: React.FC = () => {
 
               {/* Top Tag */}
               <div className="absolute top-4 left-4">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-white/90 text-brand-primary backdrop-blur-md shadow-sm">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-brand-surface/90 text-brand-primary backdrop-blur-md shadow-sm">
                   <Sparkles className="w-3 h-3 text-brand-secondary" />
                   <span>{item.tag}</span>
                 </span>

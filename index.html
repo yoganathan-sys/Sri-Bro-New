@@ -5,6 +5,19 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('kavitha-theme');
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+
     <!-- Primary Meta Tags -->
     <title>Kavitha Industry | Fresh Bananas & Banana Leaves (Vazha Ilai) Wholesale Supply</title>
     <meta name="title" content="Kavitha Industry | Fresh Bananas & Banana Leaves Wholesale Supply" />

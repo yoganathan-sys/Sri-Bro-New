@@ -14,10 +14,10 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-brand-primary text-white border-t border-brand-primary-light/40">
+    <footer className="bg-brand-banner text-white border-t border-brand-primary-light/20">
       
       {/* Top Banner: Quick Contact Action */}
-      <div className="border-b border-white/10 py-8 px-4 sm:px-6 lg:px-8 bg-brand-primary-dark">
+      <div className="border-b border-white/10 py-8 px-4 sm:px-6 lg:px-8 bg-brand-banner-dark">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
 
             <a
               href={primaryTelUrl}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-brand-bg text-brand-primary font-bold text-sm shadow-soft transition-all"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-surface hover:bg-brand-bg text-brand-primary font-bold text-sm shadow-soft transition-all"
             >
               <Phone className="w-4 h-4" />
               <span>Call {BUSINESS_CONFIG.phone.primary.display}</span>

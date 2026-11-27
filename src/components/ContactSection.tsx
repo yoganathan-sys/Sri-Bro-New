@@ -29,7 +29,7 @@ export const ContactSection: React.FC = () => {
           <div className="lg:col-span-5 space-y-6">
             
             {/* WhatsApp Direct Card */}
-            <div className="bg-white rounded-3xl p-6 border border-brand-border shadow-soft flex items-start gap-4">
+            <div className="bg-brand-surface rounded-3xl p-6 border border-brand-border shadow-soft flex items-start gap-4">
               <div className="w-12 h-12 rounded-2xl bg-[#25D366]/15 text-[#25D366] flex items-center justify-center shrink-0">
                 <MessageCircle className="w-6 h-6 fill-[#25D366]" />
               </div>
@@ -56,7 +56,7 @@ export const ContactSection: React.FC = () => {
             </div>
 
             {/* Phone Call Direct Card with BOTH numbers */}
-            <div className="bg-white rounded-3xl p-6 border border-brand-border shadow-soft flex items-start gap-4">
+            <div className="bg-brand-surface rounded-3xl p-6 border border-brand-border shadow-soft flex items-start gap-4">
               <div className="w-12 h-12 rounded-2xl bg-brand-primary/10 text-brand-primary flex items-center justify-center shrink-0">
                 <Phone className="w-6 h-6" />
               </div>
@@ -72,7 +72,7 @@ export const ContactSection: React.FC = () => {
                   {/* Primary Phone */}
                   <a
                     href={primaryTelUrl}
-                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-primary hover:bg-brand-primary-dark text-white font-bold text-xs shadow-soft transition-all"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-primary-solid hover:bg-brand-primary-dark text-white font-bold text-xs shadow-soft transition-all"
                   >
                     <Phone className="w-3.5 h-3.5" />
                     <span>Call Primary: {BUSINESS_CONFIG.phone.primary.display}</span>
@@ -91,7 +91,7 @@ export const ContactSection: React.FC = () => {
             </div>
 
             {/* Email Contact Card */}
-            <div className="bg-white rounded-3xl p-6 border border-brand-border shadow-soft flex items-start gap-4">
+            <div className="bg-brand-surface rounded-3xl p-6 border border-brand-border shadow-soft flex items-start gap-4">
               <div className="w-12 h-12 rounded-2xl bg-brand-secondary/20 text-brand-primary flex items-center justify-center shrink-0">
                 <Mail className="w-6 h-6" />
               </div>
@@ -116,9 +116,9 @@ export const ContactSection: React.FC = () => {
             </div>
 
             {/* Business Address & Google Maps Card */}
-            <div className="bg-white rounded-3xl p-6 border border-brand-border shadow-soft space-y-4">
+            <div className="bg-brand-surface rounded-3xl p-6 border border-brand-border shadow-soft space-y-4">
               <div className="flex items-start gap-3.5">
-                <div className="w-10 h-10 rounded-xl bg-brand-primary text-brand-accent flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-brand-primary-solid text-brand-accent flex items-center justify-center shrink-0">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
