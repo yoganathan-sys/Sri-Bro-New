@@ -3,12 +3,13 @@ import { Phone, MessageCircle, Mail, MapPin, Clock, ExternalLink } from 'lucide-
 import { SectionHeader } from './SectionHeader';
 import { ContactForm } from './ContactForm';
 import { BUSINESS_CONFIG } from '../config/businessInfo';
-import { createWhatsAppUrl, createTelUrl, createMailtoUrl, generateGeneralGreetingWhatsAppMessage } from '../utils/contactLinks';
+import { createWhatsAppUrl, createTelUrl, createSecondaryTelUrl, createMailtoUrl, generateGeneralGreetingWhatsAppMessage } from '../utils/contactLinks';
 
 export const ContactSection: React.FC = () => {
   const whatsappUrl = createWhatsAppUrl(generateGeneralGreetingWhatsAppMessage());
-  const telUrl = createTelUrl();
-  const mailtoUrl = createMailtoUrl('Wholesale Supply Enquiry', 'Hello Sri Pachai Vazhai team, I would like to enquire about bulk banana & banana leaf supply.');
+  const primaryTelUrl = createTelUrl();
+  const secondaryTelUrl = createSecondaryTelUrl();
+  const mailtoUrl = createMailtoUrl('Wholesale Supply Enquiry', `Hello ${BUSINESS_CONFIG.companyName} team, I would like to enquire about bulk banana & banana leaf supply.`);
 
   return (
     <section id="contact" className="py-16 md:py-24 bg-brand-bg">
@@ -54,7 +55,7 @@ export const ContactSection: React.FC = () => {
               </div>
             </div>
 
-            {/* Phone Call Direct Card */}
+            {/* Phone Call Direct Card with BOTH numbers */}
             <div className="bg-white rounded-3xl p-6 border border-brand-border shadow-soft flex items-start gap-4">
               <div className="w-12 h-12 rounded-2xl bg-brand-primary/10 text-brand-primary flex items-center justify-center shrink-0">
                 <Phone className="w-6 h-6" />
@@ -63,17 +64,27 @@ export const ContactSection: React.FC = () => {
                 <span className="text-[11px] font-bold uppercase tracking-wider text-brand-secondary">
                   Voice Calling &middot; 24/7 Dispatch
                 </span>
-                <h4 className="text-lg font-bold text-brand-text mt-0.5">Phone Call Line</h4>
+                <h4 className="text-lg font-bold text-brand-text mt-0.5">Direct Phone Lines</h4>
                 <p className="text-xs text-brand-text-muted mt-1 leading-relaxed">
-                  Direct mobile dialer. Tap below to speak with our wedding delivery supervisor.
+                  Call our wholesale supply &amp; event delivery supervisors directly.
                 </p>
-                <div className="mt-3">
+                <div className="mt-3 flex flex-col sm:flex-row flex-wrap gap-2.5">
+                  {/* Primary Phone */}
                   <a
-                    href={telUrl}
+                    href={primaryTelUrl}
                     className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-primary hover:bg-brand-primary-dark text-white font-bold text-xs shadow-soft transition-all"
                   >
-                    <Phone className="w-4 h-4" />
-                    <span>Call Direct: {BUSINESS_CONFIG.phone.display}</span>
+                    <Phone className="w-3.5 h-3.5" />
+                    <span>Call Primary: {BUSINESS_CONFIG.phone.primary.display}</span>
+                  </a>
+
+                  {/* Secondary Phone */}
+                  <a
+                    href={secondaryTelUrl}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-bg hover:bg-brand-secondary/15 text-brand-primary border border-brand-border font-bold text-xs shadow-soft transition-all"
+                  >
+                    <Phone className="w-3.5 h-3.5" />
+                    <span>Call Secondary: {BUSINESS_CONFIG.phone.secondary.display}</span>
                   </a>
                 </div>
               </div>

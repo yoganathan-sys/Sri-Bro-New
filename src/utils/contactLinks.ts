@@ -107,17 +107,31 @@ export function generateGeneralGreetingWhatsAppMessage(): string {
 }
 
 /**
- * Creates telephone URL for direct dialing
+ * Creates telephone URL for primary direct dialing
  */
 export function createTelUrl(): string {
-  return `tel:${BUSINESS_CONFIG.phone.tel}`;
+  return `tel:${BUSINESS_CONFIG.phone.primary.tel}`;
 }
 
 /**
- * Trigger phone call
+ * Creates telephone URL for secondary direct dialing
+ */
+export function createSecondaryTelUrl(): string {
+  return `tel:${BUSINESS_CONFIG.phone.secondary.tel}`;
+}
+
+/**
+ * Trigger primary phone call
  */
 export function callBusinessPhone(): void {
   window.location.href = createTelUrl();
+}
+
+/**
+ * Trigger secondary phone call
+ */
+export function callBusinessSecondaryPhone(): void {
+  window.location.href = createSecondaryTelUrl();
 }
 
 /**

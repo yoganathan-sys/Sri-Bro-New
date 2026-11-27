@@ -1,12 +1,13 @@
 import React from 'react';
 import { Leaf, Phone, MessageCircle, Mail, MapPin, ArrowUp } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/businessInfo';
-import { createWhatsAppUrl, createTelUrl, createMailtoUrl, generateGeneralGreetingWhatsAppMessage } from '../utils/contactLinks';
+import { createWhatsAppUrl, createTelUrl, createSecondaryTelUrl, createMailtoUrl, generateGeneralGreetingWhatsAppMessage } from '../utils/contactLinks';
 
 export const Footer: React.FC = () => {
   const whatsappUrl = createWhatsAppUrl(generateGeneralGreetingWhatsAppMessage());
-  const telUrl = createTelUrl();
-  const mailtoUrl = createMailtoUrl('Wholesale Enquiry', 'Hello Sri Pachai Vazhai team,');
+  const primaryTelUrl = createTelUrl();
+  const secondaryTelUrl = createSecondaryTelUrl();
+  const mailtoUrl = createMailtoUrl('Wholesale Enquiry', `Hello ${BUSINESS_CONFIG.companyName} team,`);
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -39,11 +40,11 @@ export const Footer: React.FC = () => {
             </a>
 
             <a
-              href={telUrl}
+              href={primaryTelUrl}
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-brand-bg text-brand-primary font-bold text-sm shadow-soft transition-all"
             >
               <Phone className="w-4 h-4" />
-              <span>Call {BUSINESS_CONFIG.phone.display}</span>
+              <span>Call {BUSINESS_CONFIG.phone.primary.display}</span>
             </a>
           </div>
         </div>
@@ -73,15 +74,23 @@ export const Footer: React.FC = () => {
               {BUSINESS_CONFIG.shortDescription}
             </p>
 
-            <div className="pt-2 flex flex-col gap-2 text-xs text-white/90">
+            <div className="pt-2 flex flex-col gap-2.5 text-xs text-white/90">
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-brand-accent shrink-0 mt-0.5" />
                 <span>{BUSINESS_CONFIG.address.full}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-brand-accent shrink-0" />
-                <a href={telUrl} className="hover:text-brand-accent transition-colors">
-                  {BUSINESS_CONFIG.phone.display}
+                <span>Primary: </span>
+                <a href={primaryTelUrl} className="hover:text-brand-accent transition-colors underline">
+                  {BUSINESS_CONFIG.phone.primary.display}
+                </a>
+              </div>
+              <div className="flex items-center gap-2">
+                <Phone className="w-4 h-4 text-brand-accent shrink-0" />
+                <span>Secondary: </span>
+                <a href={secondaryTelUrl} className="hover:text-brand-accent transition-colors underline">
+                  {BUSINESS_CONFIG.phone.secondary.display}
                 </a>
               </div>
               <div className="flex items-center gap-2">

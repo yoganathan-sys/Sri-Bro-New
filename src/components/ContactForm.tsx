@@ -192,7 +192,7 @@ export const ContactForm: React.FC = () => {
                 setFormData({ ...formData, mobile: e.target.value });
                 if (errors.mobile) setErrors({ ...errors, mobile: '' });
               }}
-              placeholder="e.g. 9840123456"
+              placeholder="e.g. 6369595170"
               className={`w-full px-4 py-3 rounded-xl border text-sm font-medium bg-brand-bg/50 focus:bg-white focus:outline-none transition-colors ${
                 errors.mobile ? 'border-red-500 ring-1 ring-red-500' : 'border-brand-border focus:border-brand-primary'
               }`}

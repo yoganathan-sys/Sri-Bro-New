@@ -1,14 +1,21 @@
-# Sri Pachai Vazhai | Fresh Bananas & Banana Leaves Wholesale Website
+# Kavitha Industry | Fresh Bananas & Banana Leaves Wholesale Website
 
 A modern, responsive, frontend-only wholesale business website for fresh bananas and banana leaves (Vazha Ilai) supply, serving wedding functions, catering companies, wholesale distributors, and retail shops across Chennai and Bengaluru.
+
+## 🌿 Business Details
+- **Company Name:** Kavitha Industry
+- **Primary Phone:** +91 6369595170
+- **Secondary Phone:** +91 8072615880
+- **WhatsApp:** +91 6369595170
+- **Business Email:** kavithat470@gmail.com
 
 ## 🌿 Key Features
 
 - **Frontend-Only Architecture**: Zero backend, database, or server dependencies.
 - **Direct Communication Integrations**:
-  - **WhatsApp Official Click-to-Chat**: Dynamic pre-filled enquiry generator for every banana variety and leaf bundle, floating shortcut, hero CTA, and contact desk.
-  - **Phone Call (`tel:`)**: Direct dialer links throughout the navbar, hero, cards, delivery sections, and mobile quick contact bar.
-  - **Email (`mailto:`)**: Structured quotation generator with prefilled subject and formatted body.
+  - **WhatsApp Official Click-to-Chat**: Dynamic pre-filled enquiry generator for every banana variety and leaf bundle, floating shortcut, hero CTA, and contact desk using primary number `+91 6369595170`.
+  - **Phone Call (`tel:`)**: Direct dialer links throughout the navbar, hero, cards, contact section, footer, and mobile quick contact bar (`tel:+916369595170` and `tel:+918072615880`).
+  - **Email (`mailto:`)**: Structured quotation generator with prefilled subject and formatted body targeting `kavithat470@gmail.com`.
   - **Contact Enquiry Form**: Validated customer form generating instant WhatsApp and Email dispatches.
 - **Agricultural Brand Aesthetics**:
   - Primary Green: `#245C36`

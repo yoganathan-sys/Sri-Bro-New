@@ -7,6 +7,12 @@ export interface DeliveryHub {
   minimumLeadTime: string;
 }
 
+export interface PhoneInfo {
+  display: string;
+  tel: string;
+  raw: string;
+}
+
 export interface BusinessConfig {
   companyName: string;
   tagline: string;
@@ -14,10 +20,12 @@ export interface BusinessConfig {
   phone: {
     display: string;
     tel: string;
+    primary: PhoneInfo;
+    secondary: PhoneInfo;
   };
   whatsapp: {
     display: string;
-    number: string; // digits only with country code e.g. 919840288456
+    number: string; // digits only with country code e.g. 916369595170
   };
   email: {
     address: string;
@@ -47,20 +55,30 @@ export interface BusinessConfig {
 }
 
 export const BUSINESS_CONFIG: BusinessConfig = {
-  companyName: "Sri Pachai Vazhai",
+  companyName: "Kavitha Industry",
   tagline: "Fresh Bananas & Banana Leaves, Supplied with Care.",
   shortDescription: "Your trusted partner for quality banana and fresh banana leaf supply. Serving wholesalers, retailers, wedding functions and catering businesses across Chennai & Bengaluru.",
   phone: {
-    display: "+91 98402 88456",
-    tel: "+919840288456",
+    display: "+91 6369595170",
+    tel: "+916369595170",
+    primary: {
+      display: "+91 6369595170",
+      tel: "+916369595170",
+      raw: "6369595170",
+    },
+    secondary: {
+      display: "+91 8072615880",
+      tel: "+918072615880",
+      raw: "8072615880",
+    },
   },
   whatsapp: {
-    display: "+91 98402 88456",
-    number: "919840288456",
+    display: "+91 6369595170",
+    number: "916369595170",
   },
   email: {
-    address: "orders@sripachaivazhai.com",
-    display: "orders@sripachaivazhai.com",
+    address: "kavithat470@gmail.com",
+    display: "kavithat470@gmail.com",
   },
   address: {
     line1: "Wholesale Mandi Gate 4, G-Block Complex",
@@ -112,8 +130,8 @@ export const BUSINESS_CONFIG: BusinessConfig = {
     }
   ],
   socials: {
-    facebook: "https://facebook.com/sripachaivazhai",
-    instagram: "https://instagram.com/sripachaivazhai",
-    youtube: "https://youtube.com/@sripachaivazhai"
+    facebook: "https://facebook.com/kavithaindustry",
+    instagram: "https://instagram.com/kavithaindustry",
+    youtube: "https://youtube.com/@kavithaindustry"
   }
 };

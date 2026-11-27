@@ -60,7 +60,7 @@ export const DELIVERY_ZONES: DeliveryZone[] = [
       }
     ],
     hallCoverage: 'Full coverage of all Kalyana Mandapams, Community Halls, and Hotel banquet kitchens with doorstep delivery.',
-    hotline: '+91 98402 88456'
+    hotline: '+91 6369595170'
   },
   {
     id: 'bengaluru',
@@ -102,6 +102,6 @@ export const DELIVERY_ZONES: DeliveryZone[] = [
       }
     ],
     hallCoverage: 'Comprehensive coverage of all convention halls, temple dining halls, and banquet spaces in Bengaluru.',
-    hotline: '+91 98402 88456'
+    hotline: '+91 6369595170'
   }
 ];
